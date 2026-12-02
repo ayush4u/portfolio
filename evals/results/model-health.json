@@ -1,49 +1,31 @@
 {
-  "checked_at": "2026-12-01T17:51:37.047Z",
-  "primary": "nvidia/nemotron-3.5-lightning-30b-a3b",
-  "fallback": "nvidia/nemotron-3.5-bolt-e4b",
+  "checked_at": "2026-12-02T23:04:50.074Z",
+  "primary": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fallback": "nvidia/nemotron-3.5-lightning-30b-a3b",
   "previous": {
-    "primary": "nvidia/nemotron-3-ultra-550b-a55b",
-    "fallback": "nvidia/nemotron-3.5-lightning-30b-a3b"
+    "primary": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "fallback": "nvidia/nemotron-3.5-bolt-e4b"
   },
   "changed": true,
   "top2_down": false,
   "probes": [
     {
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
-      "ok": false,
-      "status": "TimeoutError",
-      "ms": 30000
+      "ok": true,
+      "status": 200,
+      "ms": 505
     },
     {
       "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "ok": true,
       "status": 200,
-      "ms": 154
+      "ms": 222
     },
     {
       "model": "minimaxai/minimax-m3.1-flash",
-      "ok": false,
-      "status": "TimeoutError",
-      "ms": 30000
-    },
-    {
-      "model": "google/gemma-3-12b-it",
-      "ok": false,
-      "status": 404,
-      "ms": 51
-    },
-    {
-      "model": "google/gemma-3-4b-it",
-      "ok": false,
-      "status": 404,
-      "ms": 43
-    },
-    {
-      "model": "nvidia/nemotron-3.5-bolt-e4b",
       "ok": true,
       "status": 200,
-      "ms": 149
+      "ms": 593
     }
   ]
 }
