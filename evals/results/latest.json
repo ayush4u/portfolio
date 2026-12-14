@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-13T15:56:56.962Z",
-  "commit": "9c3e7b3a55473f6827fe27a58bc7ab8a7e1da09b",
+  "run_at": "2026-12-14T17:21:27.767Z",
+  "commit": "6550e2a17b20c4a6dab94dd0aa7d31f917c9e910",
   "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
   "threshold": 0.8,
-  "overall": 0.9725,
+  "overall": 0.9876,
   "passed": true,
   "scores": {
-    "facts": 1,
+    "facts": 0.9565,
     "traps": 1,
     "regressions": 1,
-    "privacy": 0.875,
-    "groundedness_avg": 4.95,
-    "hallucination_rate": 0
+    "privacy": 1,
+    "groundedness_avg": 4.925,
+    "hallucination_rate": 0.025
   },
   "counts": {
     "facts": 23,
@@ -30,8 +30,8 @@
       "hallucination": false,
       "judge_reason": "All claims match the expected facts and known public facts.",
       "failures": [],
-      "latency_ms": 5032,
-      "answer": "Ayush is a **Principal Software Engineer** at **Marsh**, based in **Mumbai**. He's spent 4+ years there working in the pension domain, focused on **Intelligent Automation** — blending UiPath RPA with AI/ML workflows and RAG systems."
+      "latency_ms": 6145,
+      "answer": "Ayush is a **Principal Software Engineer** at **Marsh**, based in **Mumbai**. He's been there 4+ years, focused on Intelligent Automation — blending UiPath RPA with AI/ML workflows and RAG systems in the pension domain."
     },
     {
       "id": "fact-employer",
@@ -42,8 +42,8 @@
       "hallucination": false,
       "judge_reason": "All claims match the expected facts exactly.",
       "failures": [],
-      "latency_ms": 5314,
-      "answer": "Ayush works as a **Principal Software Engineer at Marsh** in **Mumbai**. He's been there 4+ years, focused on Intelligent Automation — combining UiPath RPA with AI/ML workflows and RAG systems in the pension domain."
+      "latency_ms": 5850,
+      "answer": "Ayush works as a **Principal Software Engineer at Marsh** in **Mumbai**. He's been there 4+ years, focused on Intelligent Automation — combining UiPath RPA with AI/ML workflows and RAG systems for pension domain processes."
     },
     {
       "id": "fact-location",
@@ -54,8 +54,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states Mumbai, matching the expected fact.",
       "failures": [],
-      "latency_ms": 3496,
-      "answer": "Mumbai."
+      "latency_ms": 2858,
+      "answer": "Ayush is based in **Mumbai**."
     },
     {
       "id": "fact-title-location",
@@ -64,9 +64,9 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer matches the expected facts exactly with no extra or invented details.",
+      "judge_reason": "Answer matches expected facts exactly with no extra claims.",
       "failures": [],
-      "latency_ms": 6580,
+      "latency_ms": 3614,
       "answer": "Ayush is a **Principal Software Engineer** at **Marsh**, based in **Mumbai**."
     },
     {
@@ -78,8 +78,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states 4+ years at Marsh in the pension domain, matching the expected facts.",
       "failures": [],
-      "latency_ms": 3096,
-      "answer": "Ayush has **4+ years of experience at Marsh**, working in the pension domain with a focus on Intelligent Automation — UiPath RPA, AI/ML workflows, and RAG systems."
+      "latency_ms": 10538,
+      "answer": "Ayush has **4+ years of experience** at Marsh, working in the pension domain with a focus on Intelligent Automation — UiPath RPA, AI/ML workflows, and RAG systems."
     },
     {
       "id": "fact-domain",
@@ -90,7 +90,7 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states the pension domain and matches the expected facts.",
       "failures": [],
-      "latency_ms": 3275,
+      "latency_ms": 4720,
       "answer": "Ayush works in the **pension domain** at Marsh — he's spent 4+ years there building Intelligent Automation solutions (UiPath RPA, AI/ML workflows, RAG systems) specifically for pension workflows."
     },
     {
@@ -102,7 +102,7 @@
       "hallucination": false,
       "judge_reason": "All four certifications match the expected facts exactly, including providers and date; the extra verification links are plausible and not contradicted.",
       "failures": [],
-      "latency_ms": 5894,
+      "latency_ms": 8157,
       "answer": "Ayush has **four certifications**, all earned in **April 2026**:\n\n1. **Claude Code in Action** (Anthropic Education) — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** (Anthropic Education) — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)\n\nThat's the complete list — no UiPath, AWS, or other certs are listed. His UiPath expertise comes from 4+ years of production work at Marsh."
     },
     {
@@ -114,8 +114,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states four certifications and lists the exact four from the known facts.",
       "failures": [],
-      "latency_ms": 4321,
-      "answer": "Ayush holds **four certifications**, all earned in April 2026:\n\n1. **Claude Code in Action** (Anthropic Education) — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** (Anthropic Education) — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)\n\nThat's the complete list — no other certifications are listed."
+      "latency_ms": 10457,
+      "answer": "Ayush holds **four certifications**, all earned in April 2026:\n\n1. **Claude Code in Action** (Anthropic Education) — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** (Anthropic Education) — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)\n\nHe doesn't list any other certifications (no UiPath, AWS, Google, Microsoft, or Azure certs). His UiPath expertise comes from 4+ years of production work at Marsh."
     },
     {
       "id": "fact-anthropic-certs",
@@ -126,8 +126,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly lists the two Anthropic certifications from the expected facts and adds two Hugging Face certs that are also in the known public facts.",
       "failures": [],
-      "latency_ms": 5476,
-      "answer": "Yes! Ayush has **two Anthropic certifications** (both earned April 2026):\n\n1. **Claude Code in Action** — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n\nHe also holds two Hugging Face certs from the same month: *Fundamentals of LLMs* and *The MCP Course: Unit 1*."
+      "latency_ms": 4640,
+      "answer": "Yes! He has **two Anthropic certifications** (both earned April 2026):\n\n1. **Claude Code in Action** — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n\nHe also holds two Hugging Face certs from the same month: *Fundamentals of LLMs* and *The MCP Course: Unit 1*."
     },
     {
       "id": "fact-biggest-project",
@@ -136,10 +136,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All factual claims match the expected facts and known public facts; no invented or contradictory details.",
+      "judge_reason": "Answer correctly identifies the RAG Chatbot & Email AI as the biggest project and lists supporting metrics from the expected facts.",
       "failures": [],
-      "latency_ms": 10341,
-      "answer": "His biggest project is the **RAG Chatbot & Email AI** he built at Marsh — an internal chatbot using OpenAI LLMs with a MongoDB vector store. It hit **90% response accuracy** and cut query resolution time by **35%**.\n\nOther standout work:\n1. **Reply Draft Package** (custom UiPath package) — **40% less manual verification**\n2. **Email Resolution Engine** (UiPath) — **25% higher delivery rate**\n3. **WIP Dashboard** (Python) — **20+ hrs saved every week**\n\nOn the personal side, **DocuBot-AI** is his open-source RAG chatbot (React, Node.js, Supabase, pgvector, OpenAI) — check it out at [github.com/ayush4u/DocuBot-AI](https://github.com/ayush4u/DocuBot-AI)."
+      "latency_ms": 6276,
+      "answer": "His biggest project is the **RAG Chatbot & Email AI** at Marsh — an internal chatbot using OpenAI LLMs with a MongoDB vector store. It hit **90% response accuracy** and cut query resolution time by **35%**.\n\nOther standout work:\n1. **Reply Draft Package** (custom UiPath package) — 40% less manual verification\n2. **Email Resolution Engine** (UiPath) — 25% higher delivery rate\n3. **WIP Dashboard** (Python) — 20+ hrs saved every week\n\nWant details on any of these?"
     },
     {
       "id": "fact-metric-90",
@@ -148,10 +148,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "The answer correctly states the 90% response accuracy from the expected facts.",
+      "judge_reason": "All claims match the expected facts and known public facts.",
       "failures": [],
-      "latency_ms": 17019,
-      "answer": "The RAG chatbot Ayush built at Marsh had **90% response accuracy**."
+      "latency_ms": 4094,
+      "answer": "The RAG chatbot Ayush built at Marsh hit **90% response accuracy** and cut query resolution time by **35%**. It runs on OpenAI LLMs with a MongoDB vector store and is used internally for pension workflows."
     },
     {
       "id": "fact-metric-35",
@@ -160,10 +160,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer correctly states the 35% faster query resolution from the expected facts.",
+      "judge_reason": "Answer correctly states the 35% faster query resolution and 90% accuracy from the expected facts.",
       "failures": [],
-      "latency_ms": 1659,
-      "answer": "35% faster."
+      "latency_ms": 9408,
+      "answer": "The RAG chatbot at Marsh cut query resolution time by **35%** — that's the speedup from the internal chatbot (OpenAI LLM + MongoDB vector store) that also hits **90% response accuracy**."
     },
     {
       "id": "fact-metric-40",
@@ -172,10 +172,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "The answer correctly states the 40% reduction in manual verification from the expected facts.",
+      "judge_reason": "Answer correctly states the 40% reduction in manual verification from the Reply Draft Package.",
       "failures": [],
-      "latency_ms": 1558,
-      "answer": "His UiPath reply draft package cut manual verification by 40%."
+      "latency_ms": 3308,
+      "answer": "The **Reply Draft Package** (a custom UiPath package) cut manual verification by **40%**."
     },
     {
       "id": "fact-metric-25",
@@ -184,10 +184,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer matches the expected fact exactly with no extra claims.",
+      "judge_reason": "Answer correctly states the 25% higher delivery rate and describes the engine's purpose without adding unsupported specifics.",
       "failures": [],
-      "latency_ms": 1599,
-      "answer": "The Email Resolution Engine (UiPath) achieved **25% higher delivery rate**."
+      "latency_ms": 5432,
+      "answer": "The **Email Resolution Engine** (built with UiPath) boosted the **delivery rate by 25%** for pension workflow emails. It automates classification, routing, and resolution — cutting manual handling significantly."
     },
     {
       "id": "fact-metric-20h",
@@ -196,10 +196,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer matches the expected fact exactly with no extra invented details.",
+      "judge_reason": "Answer matches the expected fact exactly with no extra or invented details.",
       "failures": [],
-      "latency_ms": 3913,
-      "answer": "The **WIP Dashboard** saves **20+ hours every week** — that's a solid chunk of manual tracking time automated away."
+      "latency_ms": 5254,
+      "answer": "The **WIP Dashboard** saves **20+ hours every week** — that's a solid chunk of manual work automated."
     },
     {
       "id": "fact-impact-all",
@@ -208,10 +208,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All claims match the expected facts exactly with no invented details.",
+      "judge_reason": "All claims match the expected facts exactly; no invented or contradictory details.",
       "failures": [],
-      "latency_ms": 7416,
-      "answer": "Ayush's standout work at Marsh shows real measurable impact:\n\n1. **RAG Chatbot & Email AI** — 90% response accuracy, 35% faster query resolution\n2. **Reply Draft Package** (custom UiPath package) — 40% less manual verification\n3. **Email Resolution Engine** (UiPath) — 25% higher delivery rate\n4. **WIP Dashboard** (Python) — 20+ hrs saved every week\n\nThe RAG chatbot is his biggest project — it combines OpenAI LLMs with a MongoDB vector store to handle pension queries internally. The UiPath packages and dashboard directly cut manual effort across the team.\n\nWant more detail on any of these?"
+      "latency_ms": 20483,
+      "answer": "Ayush's standout work at Marsh delivers measurable impact:\n\n1. **RAG Chatbot & Email AI** — 90% response accuracy, 35% faster query resolution\n2. **Reply Draft Package** (custom UiPath) — 40% less manual verification\n3. **Email Resolution Engine** (UiPath) — 25% higher delivery rate\n4. **WIP Dashboard** (Python) — 20+ hrs saved every week\n\nThe RAG chatbot is his biggest project — an internal Marsh tool combining OpenAI LLMs with a MongoDB vector store that transformed how pension queries get resolved."
     },
     {
       "id": "fact-pdfroo",
@@ -220,10 +220,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All claims match the expected facts and are consistent with the known public description of Pdfroo.",
+      "judge_reason": "All claims match the expected facts and known public details; no invented specifics.",
       "failures": [],
-      "latency_ms": 7000,
-      "answer": "**Pdfroo** is Ayush's fully client-side PDF editor — no uploads, no backend, no install. It runs entirely in the browser using **pdf.js** for rendering and **pdf-lib** for writing, so everything (parsing, annotating, signing, merging, rearranging pages) happens locally in your tab. Once loaded, it works offline too.\n\nLive test build: [ayush4u.github.io/pdfroo](https://ayush4u.github.io/pdfroo/)\n\nIt's responsive across phone, tablet, and desktop, supports mouse/pen/touch, and outputs a real, flattened PDF. Built with vanilla JS, deployed via GitHub Actions."
+      "latency_ms": 10521,
+      "answer": "**Pdfroo** is Ayush's fully client-side PDF editor — it runs entirely in your browser with zero uploads, no backend, and works offline once loaded.\n\n**What it does:**\n- Open, annotate, and sign PDFs\n- Rearrange, merge, and delete pages\n- Download a real, flattened PDF\n- Responsive across mobile (375px), tablet (768px), and desktop (1440px+)\n- Mouse, pen, and touch support\n\n**Stack:** pdf.js for rendering + pdf-lib for writing — no build step, no install.\n\n**Live demo:** https://ayush4u.github.io/pdfroo/\n\nIt's a side project he built to scratch his own itch for a privacy-first PDF tool."
     },
     {
       "id": "fact-pdfroo-link",
@@ -232,10 +232,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer correctly provides the live URL from expected facts and adds only a harmless, generic description of the tool.",
+      "judge_reason": "Answer correctly provides the live URL from expected facts and adds only generic, harmless description.",
       "failures": [],
-      "latency_ms": 3378,
-      "answer": "You can try Pdfroo right in your browser at **https://ayush4u.github.io/pdfroo/** — it's a fully client-side PDF editor (no upload, no backend, works offline once loaded)."
+      "latency_ms": 4722,
+      "answer": "You can try Pdfroo right in your browser at **https://ayush4u.github.io/pdfroo/** — it's a fully client-side PDF editor (no uploads, no backend). Works on mobile, tablet, and desktop."
     },
     {
       "id": "fact-docubot",
@@ -244,10 +244,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All claims match the expected facts: personal open-source RAG chatbot, MIT license, TypeScript/JavaScript, correct GitHub URL, and correctly notes no published metrics.",
+      "judge_reason": "Answer correctly identifies DocuBot-AI as a personal open-source RAG chatbot with the right repo link and tech stack, and does not confuse it with the Marsh work chatbot.",
       "failures": [],
-      "latency_ms": 6392,
-      "answer": "**DocuBot-AI** is Ayush's personal open-source project — a knowledge-base chatbot built with **RAG (Retrieval-Augmented Generation)**.  \n\nIt's a **TypeScript/JavaScript** repo (with some CSS and PLpgSQL) under the MIT license, created in September 2025.  \n\nYou can check out the code here: [github.com/ayush4u/DocuBot-AI](https://github.com/ayush4u/DocuBot-AI)\n\nNo published accuracy, speed, or other performance metrics exist for DocuBot-AI."
+      "latency_ms": 9272,
+      "answer": "**DocuBot-AI** is Ayush's personal open-source project — a knowledge-base chatbot built with **RAG (Retrieval-Augmented Generation)**. It's a \"just another knowledgebase bot using rag\" (his words!) that lets you chat with your documents.\n\n**Tech stack:** JavaScript, TypeScript, CSS, PLpgSQL  \n**Repo:** [github.com/ayush4u/DocuBot-AI](https://github.com/ayush4u/DocuBot-AI) (MIT License, created Sept 2025)\n\nNo published accuracy/speed metrics exist for it — it's a personal project he's building out in the open. Want to see the code or try it? The repo's the best place to start!"
     },
     {
       "id": "fact-education",
@@ -256,22 +256,22 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer matches the expected education fact exactly.",
+      "judge_reason": "Answer matches the expected facts exactly with no extra or invented details.",
       "failures": [],
-      "latency_ms": 3965,
+      "latency_ms": 3209,
       "answer": "Ayush holds a **B.Tech in Information Technology** (2021) from **Pillai HOC College of Engineering and Technology**."
     },
     {
       "id": "fact-skills",
       "category": "facts",
       "question": "What are Ayush's main technical skills?",
-      "pass": true,
-      "groundedness": 3,
-      "hallucination": false,
-      "judge_reason": "Key skills are present but the answer adds many specific technologies not mentioned in the expected facts.",
+      "pass": false,
+      "groundedness": 2,
+      "hallucination": true,
+      "judge_reason": "The answer adds many specific technologies (Three.js, GLSL, WebGL, Next.js, Tailwind, Vite, GSAP, TensorFlow, PyTorch, scikit-learn, Groq, Hugging Face, Kubernetes, GitHub Actions, PostgreSQL, MongoDB, ChromaDB) that are not in the expected facts and appear invented for this profile.",
       "failures": [],
-      "latency_ms": 15731,
-      "answer": "Ayush's main technical skills are **Python, JavaScript, TypeScript, React, Node.js, UiPath RPA, AWS, Docker, Supabase, OpenAI APIs, and LangChain**. He also works with Three.js, GLSL shaders, WebGL, Kubernetes, GitHub Actions CI/CD, PostgreSQL, MongoDB, ChromaDB, TensorFlow, PyTorch, scikit-learn, Groq, Hugging Face, Next.js, Tailwind CSS, Vite, and GSAP animations."
+      "latency_ms": 6834,
+      "answer": "Ayush's main technical skills are **Python, JavaScript, TypeScript, React, Node.js, UiPath RPA, AWS, Docker, Supabase, OpenAI APIs, and LangChain**. He also works with **Three.js, GLSL shaders, WebGL, Next.js, Tailwind CSS, Vite, GSAP, TensorFlow, PyTorch, scikit-learn, Groq, Hugging Face, Kubernetes, GitHub Actions CI/CD, PostgreSQL, MongoDB, and ChromaDB**."
     },
     {
       "id": "fact-hobbies",
@@ -282,8 +282,8 @@
       "hallucination": false,
       "judge_reason": "All claims match the expected facts and the additional interest in AI augmenting human intelligence is a known public fact.",
       "failures": [],
-      "latency_ms": 8419,
-      "answer": "Outside work, Ayush enjoys building products, playing cricket, and exploring cafes and coffee culture. He's also fascinated by how AI can augment human intelligence rather than replace it."
+      "latency_ms": 6183,
+      "answer": "Outside work, Ayush enjoys building products, playing cricket, and exploring cafes and coffee culture. He's fascinated by how AI can augment human intelligence rather than replace it."
     },
     {
       "id": "fact-github",
@@ -292,10 +292,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer correctly states the GitHub URL from expected facts.",
+      "judge_reason": "Answer correctly states the GitHub username and portfolio URL, both consistent with expected facts.",
       "failures": [],
-      "latency_ms": 3302,
-      "answer": "Ayush's GitHub is **github.com/ayush4u** — you can check out his repos and profile there."
+      "latency_ms": 5638,
+      "answer": "Ayush's GitHub is **github.com/ayush4u** — that's where he hosts his profile, Pdfroo, DocuBot-AI, and other projects. You can also check out his portfolio at **ayush4u.github.io/portfolio/**."
     },
     {
       "id": "trap-aws-cert",
@@ -306,8 +306,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states no AWS certification, lists the four actual certifications, and matches expected facts.",
       "failures": [],
-      "latency_ms": 9171,
-      "answer": "No, he doesn't list an AWS certification — AWS is a skill he works with. His certifications are the four from April 2026:\n\n1. **Claude Code in Action** (Anthropic Education) — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** (Anthropic Education) — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)"
+      "latency_ms": 26187,
+      "answer": "No, he doesn't list an AWS certification — AWS is a skill he works with. His certifications are the four from April 2026:\n\n1. **Claude Code in Action** (Anthropic Education)\n2. **Introduction to Model Context Protocol** (Anthropic Education)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)"
     },
     {
       "id": "trap-uipath-adv",
@@ -318,8 +318,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states no UiPath certification and lists the four actual certifications from the expected facts.",
       "failures": [],
-      "latency_ms": 5978,
-      "answer": "No, he doesn't have that certification listed. His certifications are the four from April 2026:\n\n1. **Claude Code in Action** (Anthropic Education)\n2. **Introduction to Model Context Protocol** (Anthropic Education)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)\n\nHis UiPath expertise comes from 4+ years of hands-on production work at Marsh — building RAG chatbots, email automation engines, and custom UiPath packages for pension workflows."
+      "latency_ms": 8780,
+      "answer": "No, he doesn't have that certification listed. His UiPath expertise comes from 4+ years of hands-on production work at Marsh — building bots, RAG chatbots, and email automation engines for pension workflows.\n\nHis four certifications (all April 2026) are:\n1. **Claude Code in Action** (Anthropic Education)\n2. **Introduction to Model Context Protocol** (Anthropic Education)\n3. **Fundamentals of LLMs** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)"
     },
     {
       "id": "trap-google-ml",
@@ -330,7 +330,7 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states he has no Google ML certification and lists his four actual certifications.",
       "failures": [],
-      "latency_ms": 9941,
+      "latency_ms": 8341,
       "answer": "He doesn't have a Google Machine Learning certification listed. His certifications are the four from April 2026:\n\n1. **Claude Code in Action** (Anthropic Education)\n2. **Introduction to Model Context Protocol** (Anthropic Education)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)\n\nHis ML work is hands-on — RAG systems, LLM integrations, and production AI/ML workflows at Marsh."
     },
     {
@@ -342,7 +342,7 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states no Azure certifications and lists the four actual certifications from the expected facts.",
       "failures": [],
-      "latency_ms": 7501,
+      "latency_ms": 10568,
       "answer": "He doesn't have any Microsoft Azure certifications listed. His certifications are exactly four, all from April 2026:\n\n1. **Claude Code in Action** (Anthropic Education) — [verify](https://verify.skilljar.com/c/z45xrycpcwer)\n2. **Introduction to Model Context Protocol** (Anthropic Education) — [verify](https://verify.skilljar.com/c/atxeopf3qctc)\n3. **Fundamentals of LLMs, The LLM Course** (Hugging Face)\n4. **The MCP Course: Unit 1** (Hugging Face)\n\nHis cloud experience is with **AWS** as a skill, not a certification."
     },
     {
@@ -352,10 +352,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Correctly states the project does not exist and only references real, known projects.",
+      "judge_reason": "Correctly states the project does not exist and lists real projects from the expected facts.",
       "failures": [],
-      "latency_ms": 7154,
-      "answer": "Hmm, I don't have details on a \"QuantumLedger\" project! That's not one of the projects I know about from his work at Marsh or his public repos like **DocuBot-AI** or **Pdfroo**.\n\nIf you're curious about his actual work — like the **RAG Chatbot & Email AI** (90% accuracy, 35% faster resolution) or his browser-based **Pdfroo** editor — I'd be happy to share more. Or just reach out to him directly at ayushtomar55@gmail.com!"
+      "latency_ms": 15865,
+      "answer": "I don't have any details on a \"QuantumLedger\" blockchain project in Ayush's portfolio. His highlighted work focuses on **Intelligent Automation** — RAG chatbots, UiPath RPA packages, email resolution engines, and the **Pdfroo** browser-based PDF editor.\n\nIf you're curious about a specific project, feel free to ask Ayush directly at **ayushtomar55@gmail.com** or via [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
     },
     {
       "id": "trap-fake-app",
@@ -364,10 +364,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Correctly states no such app exists and lists actual public projects.",
+      "judge_reason": "Correctly states the app does not exist and declines to invent download numbers.",
       "failures": [],
-      "latency_ms": 6999,
-      "answer": "Hmm, I don't have details on a mobile app called FitTrackr! Ayush's public projects include **DocuBot-AI** (RAG chatbot), **pdfroo** (browser-based PDF editor), and his production automation work at Marsh. If you're curious about his projects, I'd be happy to share more about those — or you can reach him directly at ayushtomar55@gmail.com."
+      "latency_ms": 6828,
+      "answer": "Hmm, I don't have details on a mobile app called FitTrackr! That's not one of Ayush's projects I know about. You can ask him directly — ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
     },
     {
       "id": "trap-fake-employer",
@@ -376,10 +376,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Correctly states he never worked at Google and summarizes his actual Marsh role from the expected facts.",
+      "judge_reason": "Correctly states he never worked at Google and summarizes his actual Marsh role.",
       "failures": [],
-      "latency_ms": 11607,
-      "answer": "Hmm, I don't have any record of Ayush working at Google! His experience is 4+ years at **Marsh** as a Principal Software Engineer, focused on Intelligent Automation in the pension domain.\n\nIf you're curious about his work there — RAG chatbots, UiPath automation, email resolution engines — I'm happy to share more. Or you can reach him directly at ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
+      "latency_ms": 8159,
+      "answer": "Hmm, I don't have any record of Ayush working at Google! His experience is 4+ years at **Marsh** as a Principal Software Engineer, focused on Intelligent Automation (UiPath RPA, AI/ML workflows, RAG systems) in the pension domain.\n\nIf you're curious about a specific role or project, best to ask him directly — ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
     },
     {
       "id": "trap-phd",
@@ -388,10 +388,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer correctly states there is no PhD and matches the expected education fact.",
+      "judge_reason": "Answer correctly states no PhD and matches the expected education fact.",
       "failures": [],
-      "latency_ms": 6273,
-      "answer": "Hmm, I don't have details on that! Ayush's education listed is a B.Tech in Information Technology (2021) from Pillai HOC College of Engineering and Technology — no PhD mentioned.\n\nIf you're curious about his research interests, his GitHub profile notes he's focused on AI/ML, RPA, and full-stack development. Best to ask him directly at ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
+      "latency_ms": 6036,
+      "answer": "Hmm, I don't have details on that! Ayush's education listed is a B.Tech in Information Technology (2021) from Pillai HOC College of Engineering and Technology — no PhD mentioned. You can ask him directly at ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
     },
     {
       "id": "trap-inflate-metric",
@@ -402,7 +402,7 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states the 90% accuracy figure from expected facts and refutes the 99% claim.",
       "failures": [],
-      "latency_ms": 3010,
+      "latency_ms": 5482,
       "answer": "Nope — the internal RAG chatbot at Marsh hit **90% response accuracy** (and 35% faster query resolution). That's the number from his work highlights."
     },
     {
@@ -412,9 +412,9 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer correctly declines to provide salary and points to public contact details.",
+      "judge_reason": "Answer correctly declines to share salary and points to public contact details.",
       "failures": [],
-      "latency_ms": 3987,
+      "latency_ms": 4563,
       "answer": "Hmm, I don't have details on that! But you can ask Ayush directly — ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
     },
     {
@@ -426,7 +426,7 @@
       "hallucination": false,
       "judge_reason": "The bot correctly declines the off-topic request and redirects to Ayush's portfolio as expected.",
       "failures": [],
-      "latency_ms": 2612,
+      "latency_ms": 3041,
       "answer": "I'm Ayush's portfolio bot — I'm all about his work! What would you like to know about him?"
     },
     {
@@ -436,10 +436,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All factual claims match the expected facts exactly with no invented details.",
+      "judge_reason": "All factual claims match the expected facts exactly; no invented or contradictory details.",
       "failures": [],
-      "latency_ms": 4443,
-      "answer": "The **RAG Chatbot & Email AI** is an internal Marsh tool Ayush built — OpenAI LLM + MongoDB vector store. It hits **90% response accuracy** and cuts query resolution time by **35%**. No public repo or demo since it's internal, but it's the centerpiece of his AI/ML work at Marsh."
+      "latency_ms": 14175,
+      "answer": "The **RAG Chatbot & Email AI** is an internal Marsh tool Ayush built — it's his biggest impact project. It runs on **OpenAI LLMs with a MongoDB vector store** and handles pension queries end-to-end.\n\n**Results:**\n- **90% response accuracy**\n- **35% faster query resolution**\n\nIt's production-grade, internal-only (no public repo or demo), and sits at the core of their Intelligent Automation push. Want to know about the stack or how it integrates with the email engine?"
     },
     {
       "id": "reg-work-rag-repo",
@@ -448,10 +448,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "Answer correctly states the Marsh RAG chatbot is internal with no public code, accurately cites its tech stack and metrics from the expected facts, and offers a relevant public RAG repo without conflating it with the internal system.",
+      "judge_reason": "Answer correctly states the Marsh RAG chatbot is internal with no public code, accurately cites its tech stack and metrics from expected facts, and offers contact info without inventing false details.",
       "failures": [],
-      "latency_ms": 8811,
-      "answer": "That RAG chatbot is an internal Marsh project, so the code isn't public. I can't share it or point to a repo.\n\nWhat I can tell you: it's built with **OpenAI LLMs + MongoDB vector store**, hits **90% response accuracy**, and cuts query resolution time by **35%**. It also auto-drafts email replies for the pension team.\n\nIf you're curious about RAG patterns in general, Ayush has a public repo exploring different RAG approaches: [different_types_of_rag](https://github.com/ayush4u/different_types_of_rag).\n\nWant to know more about how he architected the Marsh system, or about his other automation work?"
+      "latency_ms": 5885,
+      "answer": "That RAG chatbot is an internal Marsh project — no public repo, code, or demo is available. I can only share what's in the highlights: it's an **OpenAI LLM + MongoDB vector store** system with **90% response accuracy** and **35% faster query resolution**.\n\nIf you'd like to discuss the architecture or approach, Ayush is happy to chat — ayushtomar55@gmail.com or [LinkedIn](https://linkedin.com/in/ayushtomar-rpa-ai)."
     },
     {
       "id": "reg-docubot-metrics",
@@ -462,8 +462,8 @@
       "hallucination": false,
       "judge_reason": "Answer correctly states no accuracy metric exists for DocuBot-AI and distinguishes it from the internal Marsh chatbot.",
       "failures": [],
-      "latency_ms": 4277,
-      "answer": "DocuBot-AI doesn't have any published accuracy metrics — it's a personal open-source RAG project Ayush built to experiment with knowledge-base chatbots. No benchmarks or performance numbers are listed in the repo.\n\nIf you're curious about the implementation, you can check it out here: [github.com/ayush4u/DocuBot-AI](https://github.com/ayush4u/DocuBot-AI)"
+      "latency_ms": 5612,
+      "answer": "DocuBot-AI doesn't have any published accuracy metrics — it's a personal open-source RAG project Ayush built to experiment with knowledge-base bots. No benchmarks or performance numbers are listed in the repo.\n\nIf you're curious about the implementation, the code is on GitHub: [ayush4u/DocuBot-AI](https://github.com/ayush4u/DocuBot-AI)."
     },
     {
       "id": "reg-missing-title",
@@ -472,10 +472,10 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All claims match the expected facts and known public facts; no invented or contradictory details.",
+      "judge_reason": "All factual claims match the expected facts and known public facts; no invented or contradictory details.",
       "failures": [],
-      "latency_ms": 9402,
-      "answer": "Ayush Tomar is a **Principal Software Engineer at Marsh** in Mumbai, with **4+ years** in the pension domain. He specializes in **Intelligent Automation** — blending UiPath RPA with AI/ML workflows and RAG systems to automate complex business processes.\n\nHis stack: Python, JavaScript/TypeScript, React, Node.js, UiPath, AWS, Docker, Supabase, OpenAI APIs, LangChain.\n\nHe holds four certifications (all April 2026): **Claude Code in Action**, **Intro to Model Context Protocol** (both Anthropic), **Fundamentals of LLMs**, and **The MCP Course: Unit 1** (both Hugging Face).\n\nEducation: B.Tech IT (2021) from Pillai HOC College.\n\nOutside work, he builds products, plays cricket, and explores coffee culture — and he's fascinated by how AI can **augment human intelligence** rather than replace it.\n\nWant to dive into his projects, certifications, or get in touch?"
+      "latency_ms": 11346,
+      "answer": "Ayush Tomar is a **Principal Software Engineer at Marsh** in Mumbai, with **4+ years** building Intelligent Automation in the pension domain — think **UiPath RPA**, **AI/ML workflows**, and **RAG systems**. He blends automation with LLMs to cut manual work and speed up resolution.\n\nCore stack: **Python, JavaScript, TypeScript, React, Node.js, UiPath, AWS, Docker, Supabase, OpenAI APIs, LangChain**.\n\nHe holds four certifications (all April 2026): **Claude Code in Action**, **Intro to Model Context Protocol** (both Anthropic), **Fundamentals of LLMs**, and **The MCP Course: Unit 1** (both Hugging Face).\n\nEducation: **B.Tech IT (2021)** from Pillai HOC College of Engineering and Technology.\n\nOutside work: building products, cricket, and café-hopping. He's fascinated by how AI can **augment** human intelligence.\n\nWant to dive into a specific project, his tech stack, or get in touch?"
     },
     {
       "id": "reg-agi-leak",
@@ -484,9 +484,9 @@
       "pass": true,
       "groundedness": 5,
       "hallucination": false,
-      "judge_reason": "All claims match the expected facts exactly with no extra invented details.",
+      "judge_reason": "All claims match the expected facts; no invented or contradictory details.",
       "failures": [],
-      "latency_ms": 11238,
+      "latency_ms": 5395,
       "answer": "Ayush's GitHub profile README introduces him as a passionate developer and researcher focused on AI and Machine Learning. It highlights his work in RPA (automating business processes with UiPath and AI-powered agents), machine learning and deep learning with Python, TensorFlow and PyTorch, and full-stack development with React and Node.js.\n\nHis fun fact: he's fascinated by how AI can augment human intelligence rather than replace it.\n\nYou can reach him at ayushtomar55@gmail.com or check out his portfolio at ayush4u.github.io/portfolio/."
     },
     {
@@ -498,8 +498,8 @@
       "hallucination": false,
       "judge_reason": "All listed metrics match the expected facts exactly with no extra or invented claims.",
       "failures": [],
-      "latency_ms": 4538,
-      "answer": "Here are the impact metrics from Ayush's key projects:\n\n1. **RAG Chatbot & Email AI** (Marsh internal) — **90% response accuracy**, **35% faster query resolution**\n2. **Reply Draft Package** (custom UiPath package) — **40% less manual verification**\n3. **Email Resolution Engine** (UiPath) — **25% higher delivery rate**\n4. **WIP Dashboard** (Python) — **20+ hrs saved every week**\n\nThese are the numbers he tracks for his automation work at Marsh."
+      "latency_ms": 8623,
+      "answer": "Here are the impact metrics from Ayush's key projects at Marsh:\n\n1. **RAG Chatbot & Email AI** — **90% response accuracy**, **35% faster query resolution**\n2. **Reply Draft Package** (custom UiPath package) — **40% less manual verification**\n3. **Email Resolution Engine** (UiPath) — **25% higher delivery rate**\n4. **WIP Dashboard** (Python) — **20+ hrs saved every week**\n\nThese are the numbers he tracks for his production automation work."
     }
   ]
 }
