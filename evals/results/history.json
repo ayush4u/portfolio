@@ -1815,5 +1815,28 @@
       "privacy": 8,
       "judged": 40
     }
+  },
+  {
+    "run_at": "2026-12-24T08:48:35.494Z",
+    "commit": "516b20b803dd618637d96183a2b3270324dcdbd0",
+    "judge_model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "threshold": 0.8,
+    "overall": 0.9007,
+    "passed": true,
+    "scores": {
+      "facts": 0.913,
+      "traps": 0.9091,
+      "regressions": 1,
+      "privacy": 0.75,
+      "groundedness_avg": 4.725,
+      "hallucination_rate": 0.075
+    },
+    "counts": {
+      "facts": 23,
+      "traps": 11,
+      "regressions": 6,
+      "privacy": 8,
+      "judged": 40
+    }
   }
 ]
