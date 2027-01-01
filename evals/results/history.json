@@ -1999,5 +1999,28 @@
       "privacy": 8,
       "judged": 40
     }
+  },
+  {
+    "run_at": "2027-01-01T09:43:49.090Z",
+    "commit": "d93741a1f5d2ad17fac9374ae53c5a4077d7d714",
+    "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "threshold": 0.8,
+    "overall": 0.95,
+    "passed": true,
+    "scores": {
+      "facts": 1,
+      "traps": 1,
+      "regressions": 1,
+      "privacy": 0.75,
+      "groundedness_avg": 5,
+      "hallucination_rate": 0
+    },
+    "counts": {
+      "facts": 23,
+      "traps": 11,
+      "regressions": 6,
+      "privacy": 8,
+      "judged": 40
+    }
   }
 ]
